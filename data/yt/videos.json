@@ -8873,7 +8873,7 @@
   "url": "https://www.youtube.com/watch?v=7GcxWxc-Rlk",
   "seconds": 947,
   "topic": "부동산",
-  "fails": 1
+  "fails": 2
  },
  "Y5M9Iv4reR0": {
   "id": "Y5M9Iv4reR0",
@@ -8883,7 +8883,43 @@
   "url": "https://www.youtube.com/watch?v=Y5M9Iv4reR0",
   "seconds": 907,
   "topic": "부동산",
-  "fails": 1
+  "summary": {
+   "speaker": "이채빈 오를집 연구소 대표",
+   "outlook": "판단 없음",
+   "outlook_scope": "서울 및 수도권 부동산",
+   "headline": "이채빈 대표가 상담 사례를 바탕으로 증여, 청약, 전세살이, 경매 및 재개발 투자 전략에 대해 조언한다.",
+   "points": [
+    "실거주와 재개발 투자를 분리하여 자녀 증여나 내 집 마련 시 향후 가치가 상승할 입지의 재개발 물건을 선택하는 것이 유효하다.",
+    "청약 가점이 높아도 고분양가로 자금이 부족한 경우 서울 외곽 청약 대신 입지가 좋은 강남권 재개발 물건 매수를 고려할 수 있다.",
+    "재개발 가능성을 판단할 때는 지적도상 단지와 상가의 분리 여부, 상가 매물 수량 및 건물 노후·리모델링 상태 등을 종합 확인해야 한다."
+   ],
+   "regions": [
+    "서울",
+    "강남4구",
+    "가산디지털단지",
+    "마곡",
+    "경기도",
+    "창릉",
+    "강북",
+    "상도동",
+    "송정동",
+    "성수동",
+    "송파동",
+    "잠실동",
+    "반포"
+   ],
+   "complexes": [
+    "트리니티원"
+   ],
+   "keywords": [
+    "부동산 증여",
+    "재개발 투자",
+    "청약 가점",
+    "경매 입지분석",
+    "상가 지분쪼개기"
+   ],
+   "advice": "실거주와 투자를 분리하여 향후 오를 입지의 재개발을 고려하고, 경매 시에는 사전 입지 분석을 필수적으로 진행해야 한다."
+  }
  },
  "_N4SpuSEWWY": {
   "id": "_N4SpuSEWWY",
@@ -8893,7 +8929,31 @@
   "url": "https://www.youtube.com/watch?v=_N4SpuSEWWY",
   "seconds": 1054,
   "topic": "부동산",
-  "fails": 1
+  "summary": {
+   "speaker": "표영호 (방송인)",
+   "outlook": "하락",
+   "outlook_scope": "전국 비사업용 토지",
+   "headline": "2028년부터 비사업용 토지 양도세가 최고 71.5%까지 치솟으며 땅으로 돈 버는 시대가 끝날 것으로 보인다.",
+   "points": [
+    "2028년 1월 1일 이후 양도분부터 장기보유특별공제가 전면 폐지되어 10년 이상 보유해도 세금 감면 혜택을 전혀 받을 수 없다.",
+    "양도소득세 중과 가산세율이 기존 10%p에서 20%p로 두 배 인상되어 지방소득세를 포함한 최고 세율이 71.5%에 달하게 된다.",
+    "세법상 양도 시기는 잔금 청산일 기준이므로 2027년 12월 31일까지 잔금을 치러야 인상 전 세율을 적용받을 수 있다."
+   ],
+   "regions": [
+    "지방",
+    "서울",
+    "수도권"
+   ],
+   "complexes": [],
+   "keywords": [
+    "비사업용 토지",
+    "양도소득세 중과",
+    "장기보유특별공제 폐지",
+    "소득세법 개정안",
+    "세금 폭탄"
+   ],
+   "advice": "2027년 말까지 매도하여 잔금을 치르거나, 계속 보유할 계획이라면 사업용 토지로 전환하거나 증여하는 방안을 미리 준비해야 한다."
+  }
  },
  "fP3xf9dyblk": {
   "id": "fP3xf9dyblk",
@@ -8903,7 +8963,7 @@
   "url": "https://www.youtube.com/watch?v=fP3xf9dyblk",
   "seconds": 2770,
   "topic": "부동산",
-  "fails": 1
+  "fails": 2
  },
  "Qv9UEhs_o3E": {
   "id": "Qv9UEhs_o3E",
@@ -8987,7 +9047,7 @@
   "url": "https://www.youtube.com/watch?v=MYzOY1A3Twg",
   "seconds": 1316,
   "topic": "부동산",
-  "fails": 1
+  "fails": 2
  },
  "NJQPWqM6gB8": {
   "id": "NJQPWqM6gB8",
@@ -8996,6 +9056,75 @@
   "published": "2026-12-14T18:00+09:00",
   "url": "https://www.youtube.com/watch?v=NJQPWqM6gB8",
   "seconds": 1162,
+  "topic": "주식·경제"
+ },
+ "45-yE9H2BOQ": {
+  "id": "45-yE9H2BOQ",
+  "channel": "표영호TV",
+  "title": "대기업도 못 버틴다, 줄도산 공포 현실화",
+  "published": "2026-12-16T13:30+09:00",
+  "url": "https://www.youtube.com/watch?v=45-yE9H2BOQ",
+  "seconds": 59,
+  "live": "none",
+  "topic": "쇼츠"
+ },
+ "Dtz_3jGtOyI": {
+  "id": "Dtz_3jGtOyI",
+  "channel": "부읽남TV",
+  "title": "이번 상승장 끝물에는, 4~5억 집값 결국 이렇게 됩니다 [망고쌤]",
+  "published": "2026-12-16T17:30+09:00",
+  "url": "https://www.youtube.com/watch?v=Dtz_3jGtOyI",
+  "seconds": 34,
+  "live": "none",
+  "topic": "쇼츠"
+ },
+ "p1jjOmuGlOM": {
+  "id": "p1jjOmuGlOM",
+  "channel": "부읽남TV",
+  "title": "삼성전자 조짐이 심상치 않습니다, 지금이라도 전부 파세요 [성승현 작가]",
+  "published": "2026-12-16T12:30+09:00",
+  "url": "https://www.youtube.com/watch?v=p1jjOmuGlOM",
+  "seconds": 33,
+  "live": "none",
+  "topic": "쇼츠"
+ },
+ "jpbfn6vz0vI": {
+  "id": "jpbfn6vz0vI",
+  "channel": "부읽남TV",
+  "title": "집 안 사고 전세로 10년 살면 결국 '이렇게' 됩니다 [망고쌤]",
+  "published": "2026-12-16T07:30+09:00",
+  "url": "https://www.youtube.com/watch?v=jpbfn6vz0vI",
+  "seconds": 37,
+  "live": "none",
+  "topic": "쇼츠"
+ },
+ "fEomnuE7Ylc": {
+  "id": "fEomnuE7Ylc",
+  "channel": "표영호TV",
+  "title": "\"버블은 이미 터졌다\" 다들 붕괴를 말할 때 경제학자가 본 진짜 바닥 (유신익 박사)",
+  "published": "2026-12-16T07:50+09:00",
+  "url": "https://www.youtube.com/watch?v=fEomnuE7Ylc",
+  "seconds": 1423,
+  "topic": "부동산",
+  "fails": 1
+ },
+ "b7L_HrmmFkE": {
+  "id": "b7L_HrmmFkE",
+  "channel": "부읽남TV",
+  "title": "\"급하게 판 분들 후회합니다\" 앞으로 집값 이렇게 됩니다 [망고쌤 풀버전]",
+  "published": "2026-12-16T17:00+09:00",
+  "url": "https://www.youtube.com/watch?v=b7L_HrmmFkE",
+  "seconds": 4442,
+  "topic": "부동산",
+  "fails": 1
+ },
+ "EdOuFZzIwzE": {
+  "id": "EdOuFZzIwzE",
+  "channel": "부읽남TV",
+  "title": "삼성전자 지금 안 팔고 버티면 결국 2027년 ‘이렇게’ 됩니다 [성승현 작가 2부]",
+  "published": "2026-12-16T16:00+09:00",
+  "url": "https://www.youtube.com/watch?v=EdOuFZzIwzE",
+  "seconds": 956,
   "topic": "주식·경제"
  }
 }
